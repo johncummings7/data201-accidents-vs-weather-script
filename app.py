@@ -35,7 +35,7 @@ display_names = {
     "visibility": "Visibility (km)",
     "cloudcover": "Cloud Cover (%)",
     "conditions": "Weather Conditions",
-    "month": "Month of Year"
+    "month": "Month"
 }
 
 # ============= Binning Rules =============
